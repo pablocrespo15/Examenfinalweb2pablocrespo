@@ -1,0 +1,73 @@
+body {
+    padding-bottom: 80px;
+}
+
+.navbar-top {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.titulo-examen {
+    background-color: #e7f3ff;
+    padding: 30px;
+    margin: 0;
+    border-bottom: 2px solid #0066cc;
+}
+
+.sidebar-menu {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-right: 1px solid #dee2e6;
+    min-height: 500px;
+}
+
+.columna-vacia {
+    background-color: #ffffff;
+    min-height: 500px;
+}
+
+.foto-animada {
+    background-color: #f8f9fa;
+    padding: 20px;
+    min-height: 500px;
+}
+
+.foto-animada img {
+    animation: float 3s ease-in-out infinite;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.publicidad-card {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.publicidad-card h5 {
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.publicidad-card p {
+    margin-bottom: 1rem;
+    color: #333333;
+}
+
+.publicidad-card img {
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+    margin-top: 1rem;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
